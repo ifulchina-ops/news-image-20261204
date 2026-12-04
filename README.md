@@ -1,8 +1,8 @@
 # news-image-20261204 — Friday 4 December 2026 world news in one image
 
-[![news-image-20261204](https://img.shields.io/badge/news--image--20261204-make.fun-blue)](https://make.fun)
-[![news-image-20261204 date](https://img.shields.io/badge/news--image--20261204-2026--12--04-green)](https://make.fun)
-[![news-image-20261204 format](https://img.shields.io/badge/news--image--20261204-PNG%201024x1024-orange)](https://make.fun)
+[![news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/c/news-image-20261204)
+[![news-image-20261204 rank](https://make.fun/badge/news-image-20261204/ifulchina-ops/news-image-20261204/rank.svg)](https://make.fun/c/news-image-20261204)
+[![news-image-20261204 reward](https://make.fun/badge/news-image-20261204/ifulchina-ops/news-image-20261204/reward.svg)](https://make.fun/c/news-image-20261204)
 
 One dense front page summing up Friday 4 December 2026: Bitcoin's 12% crash to
 $51,911 leads, with Kyiv's day of mourning and Gaza's stabilization-force plan as
