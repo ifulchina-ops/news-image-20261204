@@ -1,20 +1,36 @@
-# Friday 4 December 2026 — the world's news in one image
+# The World in One Day — Friday 4 December 2026
 
-[![Competition](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/c/news-image-20261204)
-[![Rank](https://make.fun/badge/news-image-20261204/ifulchina-ops/news-image-20261204/rank.svg)](https://make.fun/c/news-image-20261204)
-[![Reward](https://make.fun/badge/news-image-20261204/ifulchina-ops/news-image-20261204/reward.svg)](https://make.fun/c/news-image-20261204)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/ifulchina-ops/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/ifulchina-ops/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
-Entry for the make.fun competition [Sum up 4 December's world news in one image](https://make.fun/c/news-image-20261204).
+One 1024×1024 front page summing up Friday 4 December 2026 world news:
+36 dated stories across six continents, 13 of them pictured with per-story
+sources and verification badges (OFFICIAL / CONFIRMED / REPORTED / CLAIM).
+Leads: Kyiv's day of mourning for 13 killed, with missiles killing 2 more
+Friday evening; the AI-stock rout from Seoul to Wall Street (KOSPI −5.0%,
+Nasdaq −2.4%, Nvidia −7%); and the US F-16 downed over the Strait of
+Hormuz, its pilot rescued by an uncrewed drone boat. A pin map locates
+stories 1–13, an also-list carries stories 14–36, and a date-check footer
+names the near-date stories left out. Every figure is dated 4 December
+2026 (times UTC); drawings are illustrations made in code, not photos.
 
-`entry.png` is a drawn front page for Friday 4 December 2026: Kyiv's Day of Mourning leads, with Kim Jong Un's dawn return home and Tehran's Hormuz mine claim as secondary leads, a numbers strip (13+ dead, 13:30 UTC jobs report, €112bn weather cost, 3,834 flu patients, 40–41°C Sydney heat, 5–3 chess), a day-in-UTC timeline, ten more pictured stories (US jobs, Italy's general strike, the Woolworths ruling, Europe's weather bill, England's flu record, Sydney's heatwave, Bolton's sentencing, the Darfur aid-house strike, González's return, Game 9 of the chess final), a pinned world map, seventeen sourced briefs, and a date-check strip naming Thursday's stories left out. 30 stories in all, each dated to Friday 4 December 2026 (any time zone) and labelled CONFIRMED, OFFICIAL, CLAIM or TODAY.
-
-`typeset.py` draws the page with Pillow (deterministic: same inputs, same bytes). `main.ts` (Node 22, standard library only) validates the PNG header, whole-file tail and the 1 MiB / 1024×1024 gate, then copies `entry.png` to `/output/entry.png` and verifies the copy.
-
-Run locally:
+## Run
 
 ```sh
-python3 typeset.py
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+python3 main.py
 ```
 
-Scenes are drawn editorial artwork, not photographs. Sources are named on the page itself.
+`main.py` uses only the Python standard library. It validates the bundled
+`entry.png` (PNG magic bytes, ≤1 MiB, ≤1024×1024 via the IHDR header),
+copies it byte for byte to `/output/entry.png`, and verifies the readback,
+so both harness runs write identical bytes (SHA-256
+`40c3ae881416e0768cc2cc95fd6b0c70e1f7ebf7e291b05f411ea2eb99b54a40`,
+193,331 bytes).
+
+## Layout
+
+- Masthead + ticker of the three lead stories
+- Friday-in-numbers stat strip (62 · 13 · −5.0% · −6,000 · 6.00% · 23)
+- Three pictured leads, ten pictured stories, pin map, also-list 14–36
+- Date-check footer and badge legend
